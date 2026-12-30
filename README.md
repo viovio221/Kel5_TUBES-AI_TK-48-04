@@ -3,7 +3,7 @@ Untuk cara menjalankan hanya perlu menjalan can di google collab
 2. lalu mengimport tersebut ke laman google collab
 3. setelah itu tinggal menjalankan semua tahap
 
-catatan(dataset sudah dimasukkan di gdrive jadi tidak perlu mengimpost dataset
+catatan(dataset sudah dimasukkan di gdrive jadi tidak perlu mengimport dataset, dan id gdrive sudah ada dalam google collab nya jadi tinggal run)
 
 terimakasih 
 
