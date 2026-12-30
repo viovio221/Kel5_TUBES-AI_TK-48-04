@@ -1,0 +1,15 @@
+Untuk cara menjalankan hanya perlu menjalan can di google collab
+1. Mendownload File ipynb
+2. lalu mengimport tersebut ke laman google collab
+3. setelah itu tinggal menjalankan semua tahap
+
+catatan(dataset sudah dimasukkan di gdrive jadi tidak perlu mengimpost dataset
+
+terimakasih 
+
+dibuat oleh 
+Azzam Zulfan Noya 
+Ossa Athala Alfarel
+Farhan Rasya Sunarya 
+
+TK-48-04
