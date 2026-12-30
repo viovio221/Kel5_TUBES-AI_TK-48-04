@@ -8,8 +8,8 @@ catatan(dataset sudah dimasukkan di gdrive jadi tidak perlu mengimport dataset, 
 terimakasih 
 
 dibuat oleh 
-Azzam Zulfan Noya 
-Ossa Athala Alfarel
-Farhan Rasya Sunarya 
+1.Azzam Zulfan Noya 
+2.Ossa Athala Alfarel
+3.Farhan Rasya Sunarya 
 
 TK-48-04
